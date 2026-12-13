@@ -1,0 +1,41 @@
+{
+  "disciplina": "gdbd",
+  "integrantes": [
+    {
+      "matricula": "2025000675",
+      "nome": "Severino Henrique de Araújo Neto"
+    },
+    {
+      "matricula": "2025000450",
+      "nome": "Laura Silva Soares de Melo"
+    },
+    {
+      "matricula": "2025000437",
+      "nome": "Tiago Roberto Cavalcanti Pimentel"
+    },
+    {
+      "matricula": "2025000741",
+      "nome": "Mateus Albuquerque Falcão"
+    }
+  ],
+  "clube": "Nottingham Forest FC",
+  "respostas": {
+    "jogos": 38,
+    "pontos": 65,
+    "saldo_gols": 12,
+    "pontos_casa": 32,
+    "pontos_fora": 33,
+    "maior_vitoria_saldo": 7,
+    "melhor_mes": "2024-12",
+    "maior_sequencia_invicta": 8
+  },
+  "athena_query_ids": [
+    "6c9597ef-ff97-4698-87fd-98d9585d7d27",
+    "efdf0f11-3423-4146-8ed5-cd946028fbea",
+    "579b1504-6248-4d54-9014-42e279200c2c",
+    "035fb376-91a7-4340-bf1e-5ec05caf0515",
+    "6508e371-b6c3-4064-a2d0-4f81a17eafed"
+  ],
+  "bytes_csv": 19092,
+  "bytes_parquet_particionado": 97
+}
